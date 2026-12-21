@@ -5,6 +5,8 @@ description: Give Claude Code's Second Brain live $0 web search, low-token highl
 
 # claude-fang — Claude Code Skill
 
+Built for Claude Code + Claude Opus 5.6 (`claude-opus-5-6`). Opus 5.6 handles long, low-steering audits well, so let it run the full workflow below end to end.
+
 Use `claude-fang` whenever you are reading, updating, or fact-checking a local Markdown or Obsidian Second Brain vault.
 
 ## When to invoke
