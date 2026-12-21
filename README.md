@@ -16,6 +16,8 @@
 
 ---
 
+> **Built for Claude Code + Claude Opus 5.6** (`claude-opus-5-6`, GA Dec 21, 2026). Opus 5.6 can run hours-long jobs like auditing a large codebase with little steering, so pair it with `claude-fang audit --live` to let it sweep your whole vault overnight.
+
 ## Why `claude-fang`?
 
 Local Obsidian vaults and Karpathy-style LLM Wikis have one blind spot: **the live web moves while your Markdown sits still**. Library APIs deprecate, docs 404, papers get updated, and 2023 benchmarks quietly rot inside your notes.
